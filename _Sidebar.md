@@ -8,5 +8,6 @@
 - [Audio Analysis Tools](https://github.com/nafeu/oavp/wiki/Analysis)
 - [Entities](https://github.com/nafeu/oavp/wiki/Entities)
   - [Amplitude](https://github.com/nafeu/oavp/wiki/Amplitude-Entity)
+  - [Interval](https://github.com/nafeu/oavp/wiki/Interval-Entity)
 - [Visualizers](https://github.com/nafeu/oavp/wiki/Visualizers)
 - [Shapes](https://github.com/nafeu/oavp/wiki/Shapes)
