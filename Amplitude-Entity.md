@@ -1,6 +1,4 @@
-#### Usage
-
-On **pulse**, sets `value` to `1` and decreases to `0` at given `duration` and `easing`
+On **pulse**, sets `value` to `1.0` and decreases to `0.0` at given `duration` and `easing`
 
 #### setupSketch()
 
