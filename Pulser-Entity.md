@@ -3,7 +3,7 @@ On **pulse**, sets `value` to `1.0` and decreases to `0.0` at given `duration` a
 #### setupSketch()
 
 ```java
-entities.addAmplitude("example")
+entities.addPulser("example")
   .duration(1.0) // 1 second
   .easing(Ani.LINEAR); // Linear easing;
 ```
@@ -11,21 +11,21 @@ entities.addAmplitude("example")
 #### updateSketch()
 
 ```java
-entities.getAmplitude("example").pulse();
+entities.getPulser("example").pulse();
 
 ```
 
 Or it can be paired with a boolean `trigger` to pulse if `true`:
 
 ```java
-entities.getAmplitude("example").pulseIf(trigger);
+entities.getPulser("example").pulseIf(trigger);
 
 ```
 
 #### drawSketch()
 
 ```java
-float value = entities.getAmplitude("example").getValue();
+float value = entities.getPulser("example").getValue();
 ```
 
 ---
