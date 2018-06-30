@@ -1,3 +1,9 @@
+Used for capturing any input which exhibits sudden pulses which then immediately begin tapering off and down towards inactivity.
+
+Useful for visualizing steady beats, metronomes, clocks, etc.
+
+#### Action
+
 On **pulse**, sets `value` to `1.0` and decreases to `0.0` at given `duration` and `easing`
 
 #### setupSketch()
@@ -26,6 +32,7 @@ entities.getPulser("example").pulseIf(trigger);
 
 ```java
 float value = entities.getPulser("example").getValue();
+// Do something with 'value'
 ```
 
 ---
