@@ -9,5 +9,6 @@
 - [Entities](https://github.com/nafeu/oavp/wiki/Entities)
   - [Pulser](https://github.com/nafeu/oavp/wiki/Pulser-Entity)
   - [Interval](https://github.com/nafeu/oavp/wiki/Interval-Entity)
+  - [Grid Interval](https://github.com/nafeu/oavp/wiki/Grid-Interval-Entity)
 - [Visualizers](https://github.com/nafeu/oavp/wiki/Visualizers)
 - [Shapes](https://github.com/nafeu/oavp/wiki/Shapes)

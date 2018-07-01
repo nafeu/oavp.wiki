@@ -2,9 +2,16 @@ A multidimensional storage class for storing arrays of floats. The input `float[
 
 In the **draw** loop, this allows you to draw the current snapshot of whatever you are observing, as well as an `n` length history of it's snapshots. Useful for meshes created out of audio spectrum values.
 
+#### Options
+
+|Name|Type|Default|Setter|Description|
+|-|-|-|-|-|
+| delay | int | `1` | `delay(int numFrames)` | Number of render frames to skip before updating |
+| averageWeight | float | `1` | `averageWeight(float weight)` | Weight of averages when shifting values through the storage array |
+
 #### Action
 
-On **update**, shifts all the contents of the storage array one position to the right and puts the given snapshot data into first position.
+On `update(float snapshot)`, `update(float snapshot[])` and `update(boolean snapshot)`, shifts all the contents of the storage array one position to the right and puts the given snapshot data into first position. If snapshot is a boolean it converts it to `1.0` or `0.0`.
 
 #### setupSketch()
 
@@ -17,9 +24,7 @@ entities.addInterval("example", intervalSize, snapshotSize);
 #### updateSketch()
 
 ```java
-float averageWeight = 1;
-float currentAudioLevel = analysis.getLevel();
-entities.getInterval("example").update(currentAudioLevel, averageWeight);
+entities.getInterval("example").update(analysis.getLevel());
 ```
 
 #### drawSketch()
@@ -31,6 +36,9 @@ for (int i = 0; i < interval.getIntervalSize()) {
   // Do something with 'snapshot[]'
 }
 ```
+
+#### References
+- [Analysis](https://github.com/nafeu/oavp/wiki/Analysis)
 
 ---
 
