@@ -6,11 +6,13 @@
 ### Reference
 
 - [Audio Analysis Tools](https://github.com/nafeu/oavp/wiki/Analysis)
+- [Palette](https://github.com/nafeu/oavp/wiki/Palette)
 - [Entities](https://github.com/nafeu/oavp/wiki/Entities)
   - [Pulser](https://github.com/nafeu/oavp/wiki/Pulser-Entity)
   - [Interval](https://github.com/nafeu/oavp/wiki/Interval-Entity)
   - [Grid Interval](https://github.com/nafeu/oavp/wiki/Grid-Interval-Entity)
   - [Emission](https://github.com/nafeu/oavp/wiki/Emission-Entity)
+  - [Rhythm](https://github.com/nafeu/oavp/wiki/Rhythm-Entity)
 - [Emitters](https://github.com/nafeu/oavp/wiki/Emitters)
 - [Visualizers](https://github.com/nafeu/oavp/wiki/Visualizers)
 - [Shapes](https://github.com/nafeu/oavp/wiki/Shapes)
