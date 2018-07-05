@@ -15,6 +15,7 @@
   - [Rhythm](https://github.com/nafeu/oavp/wiki/Rhythm-Entity)
   - [Counter](https://github.com/nafeu/oavp/wiki/Counter-Entity)
   - [Rotator](https://github.com/nafeu/oavp/wiki/Rotator-Entity)
+  - [Color Rotator](https://github.com/nafeu/oavp/wiki/Color-Rotator-Entity)
 - [Emitters](https://github.com/nafeu/oavp/wiki/Emitters)
 - [Visualizers](https://github.com/nafeu/oavp/wiki/Visualizers)
 - [Shapes](https://github.com/nafeu/oavp/wiki/Shapes)
