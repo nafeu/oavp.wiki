@@ -4,7 +4,7 @@ Rhythm and tempo object used for syncronized pulses.
 
 |Name|Type|Default|Setter|Description|
 |-|-|-|-|-|
-| duration | float | none | `duration(float seconds)` | Time (in seconds) for a single beat, used to set `tempo` |
+| tempo | float | `60` | `duration(float seconds)` | Time (in seconds) for a single beat, used to set `tempo` |
 | tempo | float | `60` | `tempo(float bpm)` | Sets `tempo` in beats per minute |
 | limit | int | `1000` | `limit(float bpm)` | Number of beats to occur in total |
 | sensitivity | int | `100` | `sensitivity(int milliseconds)` | Time window (in milliseconds) for sensitivity of beat detection algorithm |
