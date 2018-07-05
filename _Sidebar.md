@@ -13,6 +13,7 @@
   - [Grid Interval](https://github.com/nafeu/oavp/wiki/Grid-Interval-Entity)
   - [Emission](https://github.com/nafeu/oavp/wiki/Emission-Entity)
   - [Rhythm](https://github.com/nafeu/oavp/wiki/Rhythm-Entity)
+  - [Counter](https://github.com/nafeu/oavp/wiki/Counter-Entity)
 - [Emitters](https://github.com/nafeu/oavp/wiki/Emitters)
 - [Visualizers](https://github.com/nafeu/oavp/wiki/Visualizers)
 - [Shapes](https://github.com/nafeu/oavp/wiki/Shapes)
