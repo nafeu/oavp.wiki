@@ -17,6 +17,7 @@
   - [Rotator](https://github.com/nafeu/oavp/wiki/Rotator-Entity)
   - [Color Rotator](https://github.com/nafeu/oavp/wiki/Color-Rotator-Entity)
   - [Oscillator](https://github.com/nafeu/oavp/wiki/Oscillator-Entity)
+  - [Terrain](https://github.com/nafeu/oavp/wiki/Terrain-Entity)
 - [Emitters](https://github.com/nafeu/oavp/wiki/Emitters)
 - [Visualizers](https://github.com/nafeu/oavp/wiki/Visualizers)
 - [Shapes](https://github.com/nafeu/oavp/wiki/Shapes)
