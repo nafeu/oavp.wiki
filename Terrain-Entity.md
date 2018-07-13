@@ -40,15 +40,15 @@ float window[][] = entities.getTerrain("example").getWindow(position, windowSize
 #### Terrain Hills
 
 ```java
-void setupExamples() {
+void setupSketch() {
   entities.addTerrain("example");
 }
 
-void updateExamples() {
+void updateSketch() {
 
 }
 
-void drawExamples() {
+void drawSketch() {
   palette.reset(palette.flat.black, palette.flat.white, 2);
 
   visualizers
