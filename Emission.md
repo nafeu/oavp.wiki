@@ -5,5 +5,5 @@ Generic reference object for emitter class, has a lifespan that is defined by th
 On `update()`, if `value` is equal to `1.0`, `isDead` is set to `true`.
 
 #### References
-- [Emitters](https://github.com/nafeu/oavp/wiki/Emitters)
+- [Emitters](https://github.com/nafeu/oavp/wiki/Emitter)
 
