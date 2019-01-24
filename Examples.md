@@ -1,15 +1,15 @@
 #### Interval Spectrum Mesh with zSquares
 
 ```java
-void setupExamples() {
+void setupSketch() {
   entities.addInterval("spectrum", 30, analysis.getAvgSize());
 }
 
-void updateExamples() {
+void updateSketch() {
   entities.getInterval("spectrum").update(analysis.getSpectrum());
 }
 
-void drawExamples() {
+void drawSketch() {
   palette.reset(palette.flat.white, palette.flat.black, 2);
 
   visualizers
@@ -32,19 +32,19 @@ void drawExamples() {
 #### Ghost Circle Cube Splash
 
 ```java
-void setupExamples() {
+void setupSketch() {
   entities.addPulser("example");
   entities.addEmissions("example");
   entities.addInterval("example", 10, 1);
 }
 
-void updateExamples() {
+void updateSketch() {
   entities.getPulser("example").pulseIf(analysis.isBeatOnset());
   emitters.useEmissions("example").emitIf(analysis.isBeatOnset());
   entities.getInterval("example").update(entities.getPulser("example").getValue());
 }
 
-void drawExamples() {
+void drawSketch() {
   palette.reset(palette.flat.white, palette.flat.blue, 2);
 
   visualizers
@@ -231,5 +231,74 @@ void keyPressed() {
   if (key == 'e') { entities.getOscillator("c").duration(2).easing(Ani.CUBIC_IN_OUT).restart(); }
   if (key == 'r') { entities.getOscillator("d").duration(2).easing(Ani.CUBIC_IN_OUT).restart(); }
   if (key == 't') { entities.getOscillator("e").duration(2).easing(Ani.CUBIC_IN_OUT).restart(); }
+}
+```
+
+---
+
+#### XYZ Axis Rotating Flatboxes
+
+```java
+void setupSketch() {
+  entities.addRotator("anglesX")
+    .add(0)
+    .add(45)
+    .add(90)
+    .add(135)
+    .add(180);
+  entities.addRotator("anglesY")
+    .add(0)
+    .add(45)
+    .add(90)
+    .add(135)
+    .add(180);
+  entities.addRotator("anglesZ")
+    .add(0)
+    .add(45)
+    .add(90)
+    .add(135)
+    .add(180);
+  entities.addColorRotator("colors")
+    .add(palette.flat.blue)
+    .add(palette.flat.red)
+    .add(palette.flat.green)
+    .add(palette.flat.yellow);
+
+  entities.getRotator("anglesX").rotate();
+  entities.getRotator("anglesY").rotate();
+  entities.getRotator("anglesZ").rotate();
+  entities.rotateColorRotator("colors");
+}
+
+void updateSketch() {
+
+}
+
+void drawSketch() {
+  palette.reset(entities.getColorRotator("colors").getColor(), palette.flat.black, 2);
+
+  visualizers
+    .create()
+    .center().middle()
+    .rotate(entities.getRotator("anglesX").getX(), entities.getRotator("anglesY").getX(), entities.getRotator("anglesZ").getX())
+    .dimensions(oavp.width(0.25), oavp.height(0.25))
+    .draw.basicLevelFlatbox(oscillate(100, 200, 0.005))
+    .rotate(entities.getRotator("anglesX").getX(), entities.getRotator("anglesY").getX(), entities.getRotator("anglesZ").getX())
+    .moveDown(oavp.width(oscillate(0.125, 0.050, 0.005)))
+    .draw.basicLevelFlatbox(oscillate(75, 175, 0.010))
+    .rotate(entities.getRotator("anglesX").getX(), entities.getRotator("anglesY").getX(), entities.getRotator("anglesZ").getX())
+    .moveDown(oavp.width(oscillate(0.125, 0.050, 0.010)))
+    .draw.basicLevelFlatbox(oscillate(50, 150, 0.015))
+    .rotate(entities.getRotator("anglesX").getX(), entities.getRotator("anglesY").getX(), entities.getRotator("anglesZ").getX())
+    .moveDown(oavp.width(oscillate(0.125, 0.050, 0.015)))
+    .draw.basicLevelFlatbox(oscillate(25, 125, 0.020))
+    .done();
+}
+
+void keyPressed() {
+  if (key == 'q') { entities.getRotator("anglesX").rotate(); }
+  if (key == 'w') { entities.getRotator("anglesY").rotate(); }
+  if (key == 'e') { entities.getRotator("anglesZ").rotate(); }
+  if (key == 'r') { entities.rotateColorRotator("colors"); }
 }
 ```
